@@ -1,5 +1,62 @@
 <Configuration>
   <Target name="My Computer">
     <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="AOC.lvlib:Get Input.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="d1.lvlib:p1.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="356"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="d1.lvlib:p2.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="825"/>
+          <SignalUID value="1740"/>
+          <SignalUID value="1638"/>
+          <SignalUID value="1711"/>
+          <SignalUID value="2370"/>
+          <SignalUID value="639"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="d2.lvlib:p1.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="200"/>
+          <SignalUID value="894"/>
+        </Generic>
+      </Probes>
+    </VI>
   </Target>
 </Configuration>

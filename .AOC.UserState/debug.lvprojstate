@@ -94,5 +94,49 @@
         </Smart>
       </Probes>
     </VI>
+    <VI name="d5.lvlib:Divide.lvclass:Press.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="533"/>
+          <SignalUID value="675"/>
+          <SignalUID value="511"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="d5.lvlib:p1.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+        </Generic>
+        <Custom>
+          <Probe signalUID="1047" menuID="186" itemID="1" path="C:\Users\Craig\OneDrive\Documents\LabVIEW Data\Probes\Timing Probe.vi"/>
+          <Probe signalUID="879" menuID="186" itemID="1" path="C:\Users\Craig\OneDrive\Documents\LabVIEW Data\Probes\Timing Probe.vi"/>
+        </Custom>
+      </Probes>
+    </VI>
+    <VI name="d5.lvlib:p2.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="1396"/>
+        </Generic>
+      </Probes>
+    </VI>
   </Target>
 </Configuration>
